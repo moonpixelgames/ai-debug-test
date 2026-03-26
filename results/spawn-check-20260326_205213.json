@@ -1,0 +1,5 @@
+{"timestamp": "2026-03-26T20:52:13+01:00", "checks": {
+"cli_available": true,
+"gateway_running": true,
+"spawn_command_available": false,
+"check_complete": true}}
